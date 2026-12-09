@@ -1,0 +1,21 @@
+MESSAGE 1
+- Tool used: ChatGPT
+- Original prompt: write me an email for my boss
+- Result: ChatGPT did not write an email. It only asked what the purpose of the email was, because it had no context about me or my boss.
+- Improved prompt: I'm a project manager at Lumio, a 40-person company that makes lamps and light fittings. Lumio is moving its headquarters to the planet Magrathea in 5 weeks, and I've decided to follow. I'm also launching the AUBE lamp range for the client Bazar Betelgeuse in 6 weeks. Write an email to my manager Marek asking how the move will work: the exact date and time, what each employee has to prepare, and what the company will cover (transport, housing, costs). Tone: professional but friendly. Length: short, under 150 words. Format: an email with a subject line and a bulleted list of my questions.
+- Result: ChatGPT wrote a ready-to-send email addressed to Marek, with a clear list of questions (date, preparation, transport, housing, expenses) and a mention of the AUBE launch. It forgot the subject line and left [Your Name] to fill in.
+- What made the difference: Giving my role, my situation, a clear goal and the format let the AI write a usable email instead of asking me questions.
+MESSAGE 2
+- Tool used: ChatGPT
+- Original prompt: dinner idea
+- Result: ChatGPT suggested 4 generic dishes (creamy chicken pasta, grilled chicken with rice, beef tacos, chicken wraps) and asked if I wanted to cook or order. No recipe, no quantities, and nothing adapted to a family or a situation.
+- Improved prompt: I'm moving to another planet in 5 weeks, so my kitchen is half packed in moving boxes. I need dinner ideas for my household of 4: two adults and two children aged 9 and 6. The kids are picky and don't like spicy food. Give me 3 dinner ideas that take 30 minutes max, use only a few pots and pans, and need simple ingredients. Format: a table with the dish name, preparation time, and the equipment needed. Then give the full recipe for the one you recommend most.
+- Result: ChatGPT gave a table of 3 dishes with preparation time and equipment (creamy chicken pasta, chicken quesadillas, cheesy beef and rice), then a full recipe for the creamy chicken pasta with ingredients, steps, tips for the children (mild flavours) and a tip for packing a small kitchen box.
+- What made the difference: Describing my household, my half-packed kitchen and my constraints made the answer fit my real life instead of being generic.
+MESSAGE 3
+- Tool used: ChatGPT
+- Original prompt: explain pensions
+- Result: ChatGPT wrote a long, detailed explanation for an adult: definition, types of pensions, a calculation example, a vocabulary table and even a section about Jordan. It was not suitable for a child and went off-topic.
+- Improved prompt: My 9-year-old child just asked me: "Why doesn't Grandma work anymore, and where does her money come from?" Explain what a pension is in a simple, warm way a 9-year-old can understand. Use one everyday comparison (like a piggy bank or a game) and keep it under 120 words, with short sentences and no difficult words. Then add one example question my child might ask next, with a short answer.
+- Result: ChatGPT gave a short, warm explanation using a piggy bank comparison, with simple sentences a 9-year-old can follow, plus an example follow-up question ("Does Grandma get money every month?") with a short answer.
+- What made the difference: Telling the AI my child's exact question, the audience's age and the limits made it explain simply instead of giving an adult lesson.
